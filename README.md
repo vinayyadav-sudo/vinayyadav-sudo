@@ -1,8 +1,14 @@
-# Hi 👋, I'm Kalicherla Vinay
+## 🚀 About Me
+
+I'm Kalicherla Vinay, a First-Year B.Tech student specializing in Artificial Intelligence and Machine Learning.
+
+I am passionate about building intelligent systems, autonomous AI agents, and scalable software solutions. My current focus is on Machine Learning, Deep Learning, C++, PostgreSQL, and AI-driven applications.
+
+I enjoy solving real-world problems through technology and continuously improving my technical and communication skills.
 
 ### 🚀 AI & Machine Learning Student | Software Developer
 
-🎓 Third-Year B.Tech (AI & ML)
+🎓 First-Year B.Tech (AI & ML)
 
 🌱 Currently Learning
 - Artificial Intelligence
@@ -66,3 +72,18 @@
 ![](https://github-readme-streak-stats.herokuapp.com/?user=vinayyadav-sudo&theme=tokyonight)
 
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=vinayyadav-sudo&layout=compact&theme=tokyonight)
+
+## 🚀 My Guiding Quote
+
+> "Persistence is very important. You should not give up unless you are forced to give up."
+>
+> — Elon Musk
+
+## 🎯 2026 Goals
+
+- Build AI Agent Projects
+- Master Machine Learning
+- Contribute to Open Source
+- Reach 250+ LeetCode Problems
+- Secure AI/ML Internship
+- Publish Technical Content
